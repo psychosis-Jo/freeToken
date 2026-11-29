@@ -25,7 +25,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-16-zhinao_360",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://ai.360.com/open"
   },
   {
@@ -145,7 +145,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-01-anthropic",
     "first_seen": "2026-11-01",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://console.anthropic.com"
   },
   {
@@ -195,7 +195,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-17-anyscale",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://console.anyscale.com/register/"
   },
   {
@@ -355,6 +355,22 @@
     "claim_url": "https://cloud.cerebras.ai"
   },
   {
+    "vendor": "Cerebras",
+    "model": "通用",
+    "offer_type": "动态",
+    "amount": "",
+    "deadline": "",
+    "conditions": "",
+    "url": "https://github.com/rockbenben/free-llm-intel",
+    "summary": "更新 Free Trial 和 PAYG 层的模型限速详情，区分 gpt-oss-120b 与 qwen-3.8-27b 的具体速率与图片限制 公共端点当前仅 `gpt-oss-120b`（约 3000 tok/s）与 `qwen-3.8-27b` —— 免费层限额 5 RPM / 30K uncached TPM（90K total）/ 1M Tokens 每天、Llama 模型已不在公共目录（旧“永久免费 Developer Tier / 30 RPM /",
+    "source": "额度变动（free-llm-intel）",
+    "region": "国外",
+    "external_id": "changelog-2026-11-29-cerebras",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "claim_url": "https://cloud.cerebras.ai"
+  },
+  {
     "vendor": "Cloudflare",
     "model": "通用",
     "offer_type": "永久免费",
@@ -483,7 +499,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-04-deepseek",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "expires_on": "2026-11-01",
     "claim_url": "https://platform.deepseek.com"
   },
@@ -551,7 +567,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-15-deepseek",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://platform.deepseek.com"
   },
   {
@@ -567,7 +583,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-20-deepseek",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://platform.deepseek.com"
   },
   {
@@ -583,7 +599,7 @@
     "region": "国内",
     "external_id": "https://api-docs.deepseek.com/zh-cn/news/news0802/",
     "first_seen": "2024-08-02",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://platform.deepseek.com"
   },
   {
@@ -685,7 +701,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-09-github_copilot",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://github.com/copilot"
   },
   {
@@ -874,7 +890,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-08-google_gemini",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://aistudio.google.com"
   },
   {
@@ -890,7 +906,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-17-google_gemini",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://aistudio.google.com"
   },
   {
@@ -906,7 +922,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-20-google_gemini",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://aistudio.google.com"
   },
   {
@@ -922,7 +938,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-17-gcp_vertex_ai",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "Groq",
@@ -963,7 +979,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-28-groq",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "Hugging Face",
@@ -1105,7 +1121,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-28-onkernel",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "Mancer",
@@ -1209,7 +1225,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-21-mistral",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://console.mistral.ai"
   },
   {
@@ -1277,7 +1293,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-09-morph_labs",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://www.morphllm.com/sign-up"
   },
   {
@@ -1293,7 +1309,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-17-morph_labs",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://www.morphllm.com/sign-up"
   },
   {
@@ -1309,7 +1325,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-27-morph_labs",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://www.morphllm.com/sign-up"
   },
   {
@@ -1394,7 +1410,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-21-nango",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "Nebius",
@@ -1452,7 +1468,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-26-openai",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "OpenRouter",
@@ -1523,7 +1539,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-17-parallel_ai",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "Qoder",
@@ -1555,7 +1571,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-20-qoder",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://qoder.com/users/sign-up"
   },
   {
@@ -1571,7 +1587,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-17-relace",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "SambaNova Cloud",
@@ -1616,7 +1632,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-24-siliconflow",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -1726,7 +1742,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-16-together_ai",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://api.together.ai/signin"
   },
   {
@@ -1742,7 +1758,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-22-trae",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "Upstage",
@@ -1817,7 +1833,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-27-qiniu",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "中国电信",
@@ -1871,7 +1887,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-02-unisound_shanhai",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://ai.unisound.com"
   },
   {
@@ -1921,7 +1937,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-21-unisound_shanhai",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://ai.unisound.com"
   },
   {
@@ -1937,7 +1953,7 @@
     "region": "国内",
     "external_id": "doc:https://platform.qianwenai.com/docs/resources/free-quota",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://platform.qianwenai.com"
   },
   {
@@ -1979,7 +1995,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-16-moss",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "复旦 MOSS (MOSI)",
@@ -1994,7 +2010,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-20-moss",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "复旦 MOSS (MOSI)",
@@ -2009,7 +2025,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-21-moss",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "复旦 MOSS (MOSI)",
@@ -2024,7 +2040,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-24-moss",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "复旦 MOSS (MOSI)",
@@ -2039,7 +2055,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-28-moss",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-11-29"
   },
   {
     "vendor": "小米",
@@ -2054,7 +2070,7 @@
     "region": "国内",
     "external_id": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform#2026-6-11-%E9%82%80%E8%AF%B7%E6%9C%89%E7%A4%BC%E6%B4%BB%E5%8A%A8%E5%8D%87%E7%BA%A7",
     "first_seen": "2026-06-11",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://platform.xiaomimimo.com"
   },
   {
@@ -2070,7 +2086,7 @@
     "region": "国内",
     "external_id": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform#2026-4-29-%E9%82%80%E8%AF%B7%E6%9C%89%E7%A4%BC%E6%B4%BB%E5%8A%A8%E4%B8%8A%E7%BA%BF",
     "first_seen": "2026-04-29",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://platform.xiaomimimo.com"
   },
   {
@@ -2086,7 +2102,7 @@
     "region": "国内",
     "external_id": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform#2026-01-26-%E8%AE%A1%E8%B4%B9%E5%8A%9F%E8%83%BD%E4%B8%8A%E7%BA%BF",
     "first_seen": "2026-01-26",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://platform.xiaomimimo.com"
   },
   {
@@ -2102,7 +2118,7 @@
     "region": "国内",
     "external_id": "https://mimo.mi.com/docs/zh-CN/news/latest/beta-extended",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://platform.xiaomimimo.com"
   },
   {
@@ -2118,7 +2134,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-02-xiaomi_mimo",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "expires_on": "2026-10-21",
     "claim_url": "https://platform.xiaomimimo.com"
   },
@@ -2135,7 +2151,7 @@
     "region": "国内",
     "external_id": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform#v2232026-11-19",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://platform.xiaomimimo.com"
   },
   {
@@ -2220,7 +2236,7 @@
     "region": "国内",
     "external_id": "https://docs.bigmodel.cn/cn/update/new-releases#2026-01-19",
     "first_seen": "2026-01-19",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://open.bigmodel.cn/register"
   },
   {
@@ -2381,7 +2397,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-08-moonshot_kimi",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://platform.kimi.com"
   },
   {
@@ -2492,7 +2508,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4ernie-image-turbo-%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%B",
     "first_seen": "2026-10-17",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2508,7 +2524,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4nex-n2-proqwen35-397b-a17bminimax-m25-%E7%AD%89%E6",
     "first_seen": "2026-09-30",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2524,7 +2540,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%8E%A5%E5%8F%A3%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4%E7%94%9F%E5%9B%BE-api-%E4%B8%8B%E7%BA%BF-batch_si",
     "first_seen": "2026-09-15",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2540,7 +2556,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E4%BB%B7%E6%A0%BC%E8%B0%83%E6%95%B4deepseek-v4-flash-%E6%A8%A1%E5%9E%8B%E5%88%86%E6%9",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2590,7 +2606,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4wan22-%E7%B3%BB%E5%88%97%E4%B8%8B%E7%BA%BFminimax-",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2606,7 +2622,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4qwen3-coder-30b-a3b-instructglm-45v-%E7%AD%89%E6%A",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2622,7 +2638,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4wan22-%E7%B3%BB%E5%88%97glm-51-%E4%B8%8B%E7%BA%BFm",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2638,7 +2654,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4xing40-29b-%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%B8%8B%E7",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2814,7 +2830,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-17-stepfun",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "expires_on": "2026-11-17"
   },
   {
@@ -2843,7 +2859,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-02-aliyun_qwen",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://bailian.console.aliyun.com"
   },
   {
@@ -2860,6 +2876,7 @@
     "external_id": "changelog-2026-10-30-aliyun_qwen",
     "first_seen": "2026-10-30",
     "last_seen": "2026-11-28",
+    "missing_since": "2026-11-29",
     "claim_url": "https://bailian.console.aliyun.com"
   },
   {
@@ -2875,7 +2892,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-16-aliyun_qwen",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://bailian.console.aliyun.com"
   },
   {
@@ -2891,7 +2908,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-24-aliyun_qwen",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://bailian.console.aliyun.com"
   },
   {
@@ -2920,7 +2937,7 @@
     "region": "国内",
     "external_id": "doc:https://help.aliyun.com/zh/model-studio/new-free-quota",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "claim_url": "https://bailian.console.aliyun.com"
   },
   {
