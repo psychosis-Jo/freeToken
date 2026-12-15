@@ -68,7 +68,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-10-ai21_labs",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://studio.ai21.com"
   },
   {
@@ -196,7 +196,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-10-anyscale",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://console.anyscale.com/register/"
   },
   {
@@ -368,7 +368,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-29-cerebras",
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://cloud.cerebras.ai"
   },
   {
@@ -384,7 +384,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-12-cerebras",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://cloud.cerebras.ai"
   },
   {
@@ -430,7 +430,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-12-cloudflare_workers_ai",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://dash.cloudflare.com"
   },
   {
@@ -459,7 +459,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-05-cohere",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://dashboard.cohere.com"
   },
   {
@@ -475,7 +475,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-04-cohere",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://dashboard.cohere.com"
   },
   {
@@ -543,40 +543,6 @@
     "deadline": "",
     "conditions": "",
     "url": "https://github.com/rockbenben/free-llm-intel",
-    "summary": "deepseek-flash 底层版本更新为 DeepSeek-V4.1-Flash-1017；DeepSeek Harness/Claude Code/Codex 中访问 Search/Fetch 接口目前未计费，明确将于 2026 年 11 月 1 日起开始收费 无免费模型层，全量模型按量计费：`deepseek-flash`（DeepSeek-V4.1-Flash，支持图像理解与思考模式）、`deepseek-v4-pro`（DeepSeek-V4-Pro-0813）；上下文 1M（最大输出 384K）、峰谷定价（元/百万 tokens，高峰为工作日 9:00–12… → 无",
-    "source": "额度变动（free-llm-intel）",
-    "region": "国内",
-    "external_id": "changelog-2026-10-18-deepseek",
-    "first_seen": "2026-10-18",
-    "last_seen": "2026-11-23",
-    "missing_since": "2026-11-24",
-    "claim_url": "https://platform.deepseek.com"
-  },
-  {
-    "vendor": "DeepSeek",
-    "model": "通用",
-    "offer_type": "动态",
-    "amount": "",
-    "deadline": "",
-    "conditions": "",
-    "url": "https://api-docs.deepseek.com/zh-cn/news/news0802",
-    "summary": "DeepSeek API 创新采用硬盘缓存，价格再降一个数量级",
-    "source": "DeepSeek 动态",
-    "region": "国内",
-    "external_id": "https://api-docs.deepseek.com/zh-cn/news/news0802",
-    "first_seen": "2024-08-02",
-    "last_seen": "2026-11-23",
-    "missing_since": "2026-11-24",
-    "claim_url": "https://platform.deepseek.com"
-  },
-  {
-    "vendor": "DeepSeek",
-    "model": "通用",
-    "offer_type": "动态",
-    "amount": "",
-    "deadline": "",
-    "conditions": "",
-    "url": "https://github.com/rockbenben/free-llm-intel",
     "summary": "新增文件解析与 OCR 计费规则，新增语音合成（TTS）与语音识别（ASR）5 折限时折扣，更新联网搜索与抓取适用范围说明。 实行峰谷定价（元/百万 tokens，高峰为工作日 9:00–12:00、14:00–18:00，空闲时段半价）：deepseek-flash 输出 8.0（高峰）/4.0（空闲），缓存命中 0.04/0.02；deepseek-v4-pro 输出 27.0/13.5，缓存命中 0.30/0.15。网页搜… → 实行峰",
     "source": "额度变动（free-llm-intel）",
     "region": "国内",
@@ -616,7 +582,7 @@
     "region": "国内",
     "external_id": "https://api-docs.deepseek.com/zh-cn/news/news0802/",
     "first_seen": "2024-08-02",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://platform.deepseek.com"
   },
   {
@@ -671,7 +637,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-09-fireworks_ai",
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://app.fireworks.ai/signup"
   },
   {
@@ -687,7 +653,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-10-fireworks_ai",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://app.fireworks.ai/signup"
   },
   {
@@ -940,7 +906,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-03-google_gemini",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://aistudio.google.com"
   },
   {
@@ -956,7 +922,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-11-google_gemini",
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://aistudio.google.com"
   },
   {
@@ -1014,7 +980,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-28-groq",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "Hugging Face",
@@ -1084,7 +1050,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-12-inception_labs",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "Inference.net",
@@ -1112,7 +1078,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-09-inference_net",
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "Inference.net",
@@ -1127,7 +1093,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-10-inference_net",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "Inference.net",
@@ -1142,7 +1108,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-12-inference_net",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "Inference.net",
@@ -1183,7 +1149,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-28-onkernel",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "Kiro",
@@ -1198,7 +1164,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-01-kiro",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "Lightning AI",
@@ -1213,7 +1179,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-10-lightning_ai",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "Mancer",
@@ -1386,7 +1352,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-27-morph_labs",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://www.morphllm.com/sign-up"
   },
   {
@@ -1402,7 +1368,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-30-morph_labs",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://www.morphllm.com/sign-up"
   },
   {
@@ -1418,7 +1384,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-03-morph_labs",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://www.morphllm.com/sign-up"
   },
   {
@@ -1434,7 +1400,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-06-morph_labs",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://www.morphllm.com/sign-up"
   },
   {
@@ -1462,23 +1428,6 @@
     "source": "free-llm-api-cn（社区聚合·中文）",
     "region": "国外",
     "claim_url": "https://nlpcloud.com/home/token"
-  },
-  {
-    "vendor": "NVIDIA",
-    "model": "通用",
-    "offer_type": "动态",
-    "amount": "",
-    "deadline": "",
-    "conditions": "",
-    "url": "https://github.com/rockbenben/free-llm-intel",
-    "summary": "官网首页代表性免费模型更新，展示了 Nemotron 3.5 Super VL、Nemotron 3.5 Lightning、DeepSeek V4.1 Flash 等最新模型。 API 目录代表模型 `nvidia/nemotron-3-ultra-550b-a55b`、`nemotron-3.5-lightning-30b`、`nemotron-3-super-120b`、`deepseek-v4-pro/flash`、`kimi-k3`、`gpt-oss-120b/20b`、`glm-5…",
-    "source": "额度变动（free-llm-intel）",
-    "region": "国外",
-    "external_id": "changelog-2026-10-20-nvidia_nim",
-    "first_seen": "2026-10-20",
-    "last_seen": "2026-11-23",
-    "missing_since": "2026-11-24",
-    "claim_url": "https://build.nvidia.com"
   },
   {
     "vendor": "NVIDIA",
@@ -1535,7 +1484,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-04-nebius",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://studio.nebius.com"
   },
   {
@@ -1577,7 +1526,7 @@
     "region": "国外",
     "external_id": "changelog-2026-11-26-openai",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "OpenRouter",
@@ -1605,7 +1554,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-03-openrouter",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://openrouter.ai/settings/credits"
   },
   {
@@ -1663,7 +1612,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-01-parallel_ai",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "Qoder",
@@ -1741,7 +1690,7 @@
     "region": "国内",
     "external_id": "changelog-2026-12-14-siliconflow",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -1757,7 +1706,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-10-stability_ai",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "StreamLake",
@@ -1874,7 +1823,7 @@
     "region": "国外",
     "external_id": "changelog-2026-12-06-zed",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://dashboard.zed.dev/account"
   },
   {
@@ -1890,7 +1839,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-27-qiniu",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "中国电信",
@@ -1990,12 +1939,12 @@
     "deadline": "",
     "conditions": "以官方页面为准",
     "url": "https://platform.qianwenai.com/docs/resources/free-quota",
-    "summary": "新用户完成实名认证后可领取免费额度，了解额度有效期和用尽即停设置；新用户完成实名认证并首次开通千问AI平台后，大部分模型会自动获得独立的免费额度。该总量会随新模型上线而变化。具体哪些模型有免费额度，以权益页面显示为准。；免费额度的有效期通常为 90 天，但两类额度的起算时间不同：；：完成实名认证并开通千问AI平台时，已发布的模型会自动获得免费额度，有效期从；免费额度过期后自动失效，不支持补发、延期或重置：",
+    "summary": "免费额度 - 千问AI平台；新用户完成实名认证后可领取免费额度，了解额度有效期和用尽即停设置；新用户完成实名认证并首次开通千问AI平台后，大部分模型会自动获得独立的免费额度。该总量会随新模型上线而变化。具体哪些模型有免费额度，以权益页面显示为准。；免费额度的有效期通常为 90 天，但两类额度的起算时间不同：；：完成实名认证并开通千问AI平台时，已发布的模型会自动获得免费额度，有效期从",
     "source": "千问 · 免费额度说明",
     "region": "国内",
     "external_id": "doc:https://platform.qianwenai.com/docs/resources/free-quota",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://platform.qianwenai.com"
   },
   {
@@ -2085,7 +2034,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-24-moss",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "复旦 MOSS (MOSI)",
@@ -2100,7 +2049,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-28-moss",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "复旦 MOSS (MOSI)",
@@ -2115,7 +2064,7 @@
     "region": "国内",
     "external_id": "changelog-2026-12-04-moss",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "复旦 MOSS (MOSI)",
@@ -2130,7 +2079,7 @@
     "region": "国内",
     "external_id": "changelog-2026-12-09-moss",
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "复旦 MOSS (MOSI)",
@@ -2145,7 +2094,7 @@
     "region": "国内",
     "external_id": "changelog-2026-12-14-moss",
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "小米",
@@ -2160,7 +2109,7 @@
     "region": "国内",
     "external_id": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform#2026-6-11-%E9%82%80%E8%AF%B7%E6%9C%89%E7%A4%BC%E6%B4%BB%E5%8A%A8%E5%8D%87%E7%BA%A7",
     "first_seen": "2026-06-11",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://platform.xiaomimimo.com"
   },
   {
@@ -2176,7 +2125,7 @@
     "region": "国内",
     "external_id": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform#2026-4-29-%E9%82%80%E8%AF%B7%E6%9C%89%E7%A4%BC%E6%B4%BB%E5%8A%A8%E4%B8%8A%E7%BA%BF",
     "first_seen": "2026-04-29",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://platform.xiaomimimo.com"
   },
   {
@@ -2192,7 +2141,7 @@
     "region": "国内",
     "external_id": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform#2026-01-26-%E8%AE%A1%E8%B4%B9%E5%8A%9F%E8%83%BD%E4%B8%8A%E7%BA%BF",
     "first_seen": "2026-01-26",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://platform.xiaomimimo.com"
   },
   {
@@ -2208,7 +2157,7 @@
     "region": "国内",
     "external_id": "https://mimo.mi.com/docs/zh-CN/news/latest/beta-extended",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://platform.xiaomimimo.com"
   },
   {
@@ -2242,7 +2191,7 @@
     "region": "国内",
     "external_id": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform#v2232026-11-19",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://platform.xiaomimimo.com"
   },
   {
@@ -2284,7 +2233,7 @@
     "region": "国内",
     "external_id": "changelog-2026-12-01-zhipu_glm",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-16"
   },
   {
     "vendor": "智谱AI",
@@ -2325,7 +2274,7 @@
     "region": "国内",
     "external_id": "https://docs.bigmodel.cn/cn/update/new-releases#2026-01-19",
     "first_seen": "2026-01-19",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://open.bigmodel.cn/register"
   },
   {
@@ -2644,29 +2593,12 @@
     "deadline": "",
     "conditions": "",
     "url": "https://docs.siliconflow.cn/docs/release-notes/overview",
-    "summary": "【模型价格调整】DeepSeek-V4-Pro 缓存命中输入 tokens 价格调整",
-    "source": "硅基流动动态",
-    "region": "国内",
-    "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E4%BB%B7%E6%A0%BC%E8%B0%83%E6%95%B4deepseek-v4-pro-%E7%BC%93%E5%AD%98%E5%91%BD%E4%B8%",
-    "first_seen": "2026-08-14",
-    "last_seen": "2026-11-23",
-    "missing_since": "2026-11-24",
-    "claim_url": "https://cloud.siliconflow.cn"
-  },
-  {
-    "vendor": "硅基流动",
-    "model": "通用",
-    "offer_type": "动态",
-    "amount": "",
-    "deadline": "",
-    "conditions": "",
-    "url": "https://docs.siliconflow.cn/docs/release-notes/overview",
     "summary": "【模型服务调整】Wan2.2 系列下线，MiniMax-H3 上线",
     "source": "硅基流动动态",
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4wan22-%E7%B3%BB%E5%88%97%E4%B8%8B%E7%BA%BFminimax-",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2682,7 +2614,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4qwen3-coder-30b-a3b-instructglm-45v-%E7%AD%89%E6%A",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2698,7 +2630,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4wan22-%E7%B3%BB%E5%88%97glm-51-%E4%B8%8B%E7%BA%BFm",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2714,7 +2646,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4xing40-29b-%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%B8%8B%E7",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2730,7 +2662,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4tencenthy4-preview-%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2746,7 +2678,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E4%BB%B7%E6%A0%BC%E8%B0%83%E6%95%B4xingchenagi-%E8%AF%AD%E9%9F%B3%E8%AF%86%E5%88%AB%E",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2762,7 +2694,7 @@
     "region": "国内",
     "external_id": "https://docs.siliconflow.cn/docs/release-notes/overview#%E6%A8%A1%E5%9E%8B%E6%9C%8D%E5%8A%A1%E8%B0%83%E6%95%B4xingchengsr-v10-%E6%A8%A1%E5%9E%8B%E5%B0%86%E4%B8%",
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://cloud.siliconflow.cn"
   },
   {
@@ -2825,29 +2757,12 @@
     "deadline": "",
     "conditions": "",
     "url": "https://github.com/rockbenben/free-llm-intel",
-    "summary": "星火API新增 Spark-X2.5-1.7B 免费及 Spark-X2.5-4B 限时免费领取，均支持在产品页免费领取。 无独立注册赠金；唯一免费项为星火 Lite（额度需在星火产品页领取，规则以领取页为准）；进阶版本无公开赠送额度记载 → 无独立注册赠金；Spark-X2.5-1.7B 标明“免费”，Spark-X2.5-4B 标明“限时免费”，Spark Lite 等模型在产品页支持“免费领取” 星火 Lite —— 官方 HTTP",
-    "source": "额度变动（free-llm-intel）",
-    "region": "国内",
-    "external_id": "changelog-2026-10-20-iflytek_spark",
-    "first_seen": "2026-10-20",
-    "last_seen": "2026-11-23",
-    "missing_since": "2026-11-24",
-    "claim_url": "https://console.xfyun.cn/app/myapp"
-  },
-  {
-    "vendor": "科大讯飞星火",
-    "model": "通用",
-    "offer_type": "动态",
-    "amount": "",
-    "deadline": "",
-    "conditions": "",
-    "url": "https://github.com/rockbenben/free-llm-intel",
     "summary": "Spark-X2.5-4B 迭代升级为 Spark-X2.6-4B 并维持限时免费与1M上下文，旗舰模型更新为 Spark-X2.6。 无独立注册赠金；Spark-X2.5-1.7B 标明“免费”，Spark-X2.5-4B 标明“限时免费”，Spark Lite 等模型在产品页支持“免费领取” → 无独立注册赠金；Spark-X2.5-1.7B 标明“免费”，Spark-X2.6-4B 标明“限时免费”，产品页支持“免费领取” Spark-X2.5-",
     "source": "额度变动（free-llm-intel）",
     "region": "国内",
     "external_id": "changelog-2026-12-12-iflytek_spark",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://console.xfyun.cn/app/myapp"
   },
   {
@@ -3018,7 +2933,7 @@
     "region": "国内",
     "external_id": "changelog-2026-11-24-aliyun_qwen",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://bailian.console.aliyun.com"
   },
   {
@@ -3034,7 +2949,7 @@
     "region": "国内",
     "external_id": "changelog-2026-12-12-aliyun_qwen",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://bailian.console.aliyun.com"
   },
   {
@@ -3063,7 +2978,7 @@
     "region": "国内",
     "external_id": "doc:https://help.aliyun.com/zh/model-studio/new-free-quota",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "claim_url": "https://bailian.console.aliyun.com"
   },
   {
