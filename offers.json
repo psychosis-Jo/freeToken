@@ -586,6 +586,22 @@
     "claim_url": "https://platform.deepseek.com"
   },
   {
+    "vendor": "DeepSeek",
+    "model": "通用",
+    "offer_type": "动态",
+    "amount": "",
+    "deadline": "",
+    "conditions": "",
+    "url": "https://github.com/rockbenben/free-llm-intel",
+    "summary": "DeepSeek-V4.1-Flash-1017 已升级为 DeepSeek-V4.1-Flash-1214，调用方式保持不变；旧模型名仍可调用，但请求也会由该新版本提供服务，并按 Flash 价格计费。 无免费模型层，全量模型按量计费：`deepseek-flash`（DeepSeek-V4.1-Flash-1017，支持图像理解与思考模式）、`deepseek-v4-pro`（DeepSeek-V4-Pro-0813）；上下文 1M（最大输出 384K）、峰谷定价（元/百万 tokens，高峰为工作日 9:00–12",
+    "source": "额度变动（free-llm-intel）",
+    "region": "国内",
+    "external_id": "changelog-2026-12-16-deepseek",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "claim_url": "https://platform.deepseek.com"
+  },
+  {
     "vendor": "DigitalOcean",
     "model": "GenAI",
     "offer_type": "新用户赠送",
@@ -922,6 +938,22 @@
     "region": "国外",
     "external_id": "changelog-2026-12-11-google_gemini",
     "first_seen": "2026-12-11",
+    "last_seen": "2026-12-16",
+    "claim_url": "https://aistudio.google.com"
+  },
+  {
+    "vendor": "Google Gemini",
+    "model": "通用",
+    "offer_type": "动态",
+    "amount": "",
+    "deadline": "",
+    "conditions": "",
+    "url": "https://github.com/rockbenben/free-llm-intel",
+    "summary": "官方 rate-limits 页新增 `Lyria 4`（`lyria-4`）速率表，其免费层 RPM / TPM / RPD 均为 Not supported，免费模型清单需补充该模型无免费层；其余免费层与费率事实未变。 `Gemini 3.x Flash`、`Gemma 4`、Gemini Embedding 系列 —— 免费层可用，多数模型官方不公开逐模型限额，调用前以 AI Studio 的 Rate Limit 页为准、`Gemini Decision 1` —— 免费层可用：200 RPM / 50,000 TPM / 10,",
+    "source": "额度变动（free-llm-intel）",
+    "region": "国外",
+    "external_id": "changelog-2026-12-16-google_gemini",
+    "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
     "claim_url": "https://aistudio.google.com"
   },
@@ -1526,7 +1558,8 @@
     "region": "国外",
     "external_id": "changelog-2026-11-26-openai",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "missing_since": "2026-12-16"
   },
   {
     "vendor": "OpenRouter",
@@ -1939,7 +1972,7 @@
     "deadline": "",
     "conditions": "以官方页面为准",
     "url": "https://platform.qianwenai.com/docs/resources/free-quota",
-    "summary": "免费额度 - 千问AI平台；新用户完成实名认证后可领取免费额度，了解额度有效期和用尽即停设置；新用户完成实名认证并首次开通千问AI平台后，大部分模型会自动获得独立的免费额度。该总量会随新模型上线而变化。具体哪些模型有免费额度，以权益页面显示为准。；免费额度的有效期通常为 90 天，但两类额度的起算时间不同：；：完成实名认证并开通千问AI平台时，已发布的模型会自动获得免费额度，有效期从",
+    "summary": "新用户完成实名认证后可领取免费额度，了解额度有效期和用尽即停设置；新用户完成实名认证并首次开通千问AI平台后，大部分模型会自动获得独立的免费额度。该总量会随新模型上线而变化。具体哪些模型有免费额度，以权益页面显示为准。；免费额度的有效期通常为 90 天，但两类额度的起算时间不同：；：完成实名认证并开通千问AI平台时，已发布的模型会自动获得免费额度，有效期从；免费额度过期后自动失效，不支持补发、延期或重置：",
     "source": "千问 · 免费额度说明",
     "region": "国内",
     "external_id": "doc:https://platform.qianwenai.com/docs/resources/free-quota",
@@ -2034,7 +2067,8 @@
     "region": "国内",
     "external_id": "changelog-2026-11-24-moss",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "missing_since": "2026-12-16"
   },
   {
     "vendor": "复旦 MOSS (MOSI)",
@@ -2437,6 +2471,22 @@
     "first_seen": "2026-11-08",
     "last_seen": "2026-12-02",
     "missing_since": "2026-12-03",
+    "claim_url": "https://platform.kimi.com"
+  },
+  {
+    "vendor": "月之暗面",
+    "model": "通用",
+    "offer_type": "动态",
+    "amount": "",
+    "deadline": "",
+    "conditions": "",
+    "url": "https://github.com/rockbenben/free-llm-intel",
+    "summary": "15 元代金券的领取门槛由「注册并完成实名认证」改为「完成首次充值后领取」，赠券不再是完成认证即可得，而是付费后的首充福利。 实名认证赠送 15 元代金券（官方问答明确：“国内新用户注册并完成认证后获赠的 15 元代金券可用于 Kimi K3.1 Pro 和 Kimi K3，不可用于高速版 Kimi K3.1 Pro Highspeed”）；有效期官方未载明，以券面标注为准 → 国内用户完成首次充值后可领取 15 元代金券（官方问答明确：“国",
+    "source": "额度变动（free-llm-intel）",
+    "region": "国内",
+    "external_id": "changelog-2026-12-16-moonshot_kimi",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
     "claim_url": "https://platform.kimi.com"
   },
   {
@@ -2934,6 +2984,7 @@
     "external_id": "changelog-2026-11-24-aliyun_qwen",
     "first_seen": "2026-11-24",
     "last_seen": "2026-12-16",
+    "missing_since": "2026-12-16",
     "claim_url": "https://bailian.console.aliyun.com"
   },
   {
